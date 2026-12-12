@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+
+# training outputs
+save/
+logs/
+runs/
+
+# datasets and checkpoints
+*.pth
+*.tar.gz
+
+.DS_Store
+._*
+.idea/
+.vscode/
+
+torch_geometric.nn.conv.*_propagate_*.py
