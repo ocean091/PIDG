@@ -1,6 +1,6 @@
 # PIDG
 
-The official implementation of the paper "Patch Interactions with Dual Graphs for Fine-Grained Visual Representation".
+The official implementation of the paper "PIDG: Intra- and Inter-Image Patch Interaction Learning on Dual Graphs for Fine-Grained Visual Classification".
 
 ## Dependencies
 
